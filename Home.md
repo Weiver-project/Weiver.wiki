@@ -1,15 +1,15 @@
-Welcome to the Weiver wiki!
+# Welcome to the Weiver wiki!
 
 ## 팀 구성원
 - - -
 
-
+<br>
 
 ## 커밋 컨벤션
 - - -
 |커밋 유형|의미|
 |------|---|
-|**Feat**|새로운 기능 추가|
+|Feat|새로운 기능 추가|
 |Fix|버그 수정|
 |Docs|Style|
 |**Refactor**|코드 리팩토링|
@@ -22,5 +22,10 @@ Welcome to the Weiver wiki!
 |**Remove**|파일을 삭제하는 작업만 수행한 경우|
 |!BREAKING CHANGE|커다란 API 변경의 경우|
 |!HOTFIX|급하게 치명적인 버그를 고쳐야 하는 경우|
+* 제목과 본문을 빈행으로 문리
+* 제목 첫 글자는 대문자로, 끝에는 .금지
+* 제목은 영문 기준 50자 이내로
+
+
 
 
