@@ -3,7 +3,7 @@
 ## 팀 구성원
 | image | image  | image  | image | image  |
 |:---:|:---:|:---:|:---:|:---:|
-| 이종형 | [김현수](https://github.com/mini-boo)| [곽유섭](https://github.com/suby-kwak)| [이석현](https://github.com/Ha2sted)| [정찬영](https://github.com/jchyng)|
+| [이종형](https://github.com/Dev-LJH)| [김현수](https://github.com/mini-boo)| [곽유섭](https://github.com/suby-kwak)| [이석현](https://github.com/Ha2sted)| [정찬영](https://github.com/jchyng)|
 <br>
 
 ## 데일리 스크럼
