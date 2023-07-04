@@ -30,6 +30,7 @@
   <details>
   <summary>7월</summary>
   <div markdown="1">
+
 - [7월04일](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-4%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-(09:00-~-18:00))
   </div>
   </details>
