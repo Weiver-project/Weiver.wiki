@@ -35,6 +35,7 @@
 - [7월04일](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-4%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-(09:00-~-18:00))
 - [7월05일](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-05%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-(09:00-~-18:00))
 - [7월06일](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-6%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-(9:00-~-18:00))
+- [7월07일](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-7%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-(9:00-~-18:00))
 
   </div>
   </details>
