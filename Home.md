@@ -23,6 +23,6 @@
 | | | | | | |1|
 |2|3|[4](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-4%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-(09:00-~-18:00))|[5](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-05%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-(09:00-~-18:00))|[6](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-6%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[7](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-7%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[8](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-8%EC%9D%BC-%ED%86%A0%EC%9A%94%EC%9D%BC-(9:00-~-18:00))
 |9|10|[11](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-11%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[12](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-12%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[13](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-13%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[14](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-14%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|15|
-|16|[17](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-17%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|18|19|20|21|22|
+|16|[17](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-17%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|[18](https://github.com/Weiver-project/Weiver/wiki/7%EC%9B%94-18%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-(9:00-~-18:00))|19|20|21|22|
 |23|24|25|26|27|28|29|
 |30|31| | | | | |
